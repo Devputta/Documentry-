@@ -1,4 +1,4 @@
-# Git Interview Preparation: 20 Questions with Diagrams
+# Git Interview Preparation: 20 Questions with Diagrams: 
 
 **Level:** Beginner to Intermediate\
 **Purpose:** Understand Git concepts, explain them confidently in
@@ -6,7 +6,7 @@ interviews, and connect theory with real development workflows.
 
 ------------------------------------------------------------------------
 
-## How to use these notes
+## How to use these notes: 
 
 For each question: 1. Understand the concept in your own words. 2. Study
 the diagram and command example. 3. Practise the commands in a test
@@ -18,7 +18,7 @@ repository. 4. Try answering aloud in 30--60 seconds.
 
 ------------------------------------------------------------------------
 
-## 1. What is Git?
+## 1. What is Git?:
 
 **Answer:** Git is a distributed version control system (VCS). It
 records changes to files over time so developers can track history,
